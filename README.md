@@ -35,6 +35,10 @@ The initial prototype of Blackheart was developed with AI assistance. I am now r
 | Octave +1 | Momentary +1 octave pitch shift |
 | Octave +2 | Momentary +2 octave pitch shift |
 
+## Download
+
+Prebuilt Windows VST3 builds are available on the [Releases](https://github.com/sachhm/Blackheart/releases) page. Unzip and copy `Blackheart.vst3` to `C:\Program Files\Common Files\VST3`.
+
 ## Building
 
 ### Requirements
